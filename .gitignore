@@ -1,0 +1,9 @@
+# local config with secrets
+config/local.ini
+config/*.local.ini
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
